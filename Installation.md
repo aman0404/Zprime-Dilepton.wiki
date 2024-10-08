@@ -1,3 +1,10 @@
 Installation of the Analyzer Framework
 
 The analysis can be run over any Purdue clusters backed by Purdue CMS Tier-2 operations. Most commonly used clusters are [hammer](https://www.rcac.purdue.edu/compute/hammer) and [geddes](https://www.rcac.purdue.edu/compute/geddes). More details on Purdue CMS Tier-2 operations can be found [here](https://www.physics.purdue.edu/Tier2/user-info/index.php).
+
+
+### Instructions to login to Purdue CMS front-end on hammer
+
+Purdue CMS front-end (fe00 and fe01) servers use hammer resources. These servers operate in a same way as CERN lxplus. Each user has 25Gb of memory allocation to install, save or run analysis. To login to any of the front-end machines, one should have an access to Purdue boiler key.
+
+`ssh -XY username@hammer.rcac.purdue.edu`
