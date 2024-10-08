@@ -12,7 +12,7 @@ If you have suggestions or need more information, please contact Amandeep Kaur (
 
 ## Installation
 
-Instructions to set up the Analyzer framework that runs over NanoAOD samples can be found in the [Installation page](https://github.com/).
+Instructions to set up the Analyzer framework that runs over NanoAOD samples can be found in the [Installation page](https://github.com/aman0404/Zprime-Dilepton/wiki/Installation).
 
 Some notes that can help you with troubleshooting from previous versions of the framework can be found [here](https://github.com/).
 
