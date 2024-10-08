@@ -14,7 +14,7 @@ If you have suggestions or need more information, please contact Amandeep Kaur (
 
 Instructions to set up the Analyzer framework that runs over NanoAOD samples can be found in the [Installation page](https://github.com/aman0404/Zprime-Dilepton/wiki/Installation).
 
-Some notes that can help you with troubleshooting from previous versions of the framework can be found [here](https://github.com/).
+Some notes that can help you with troubleshooting from previous versions of the framework can be found [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Troubleshooting).
 
-At the moment we run our framework at the Purdue cluster. Instructions on how to get and set up your computing accounts and run the Analyzer framework can be found at the [NanoAOD Submission wiki page](https://github.com/).
+At the moment we run our framework at the Purdue cluster. Instructions on how to get and set up your computing accounts and run the Analyzer framework can be found at the [Job Submission wiki page](https://github.com/aman0404/Zprime-Dilepton/wiki/Setting-up-computing-account).
 
