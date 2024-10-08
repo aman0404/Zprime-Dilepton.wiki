@@ -11,5 +11,7 @@ Purdue CMS front-end (fe00 and fe01) servers use hammer resources. These servers
 
 You will either land on cms-fe00 or cms-fe01, depending on the machine load or the available resources.
 
+To avoid entering password from a secure local machine, one can setup SSH keys to login. The instructions to generate and save SSH keys are available [here](https://www.rcac.purdue.edu/knowledge/hammer/accounts/login/sshkeys).
 
 ***
+
