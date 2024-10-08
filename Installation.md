@@ -20,3 +20,4 @@ To avoid entering password from a secure local machine, one can setup SSH keys t
 One can build analysis framework in a dedicated folder in the /home/username/ directory. To run the analysis framework, one need to setup the conda environment and install some libraries. Thanks to Purdue CMS computing team, a common analysis software is built which can be used without going through the tedious installation.
 
 The details of the common analysis conda environment and the pre-installed packages can be found [here](https://analysis-facility.physics.purdue.edu/en/latest/doc-software.html).
+
