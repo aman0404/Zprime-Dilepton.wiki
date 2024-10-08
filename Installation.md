@@ -8,3 +8,8 @@ The analysis can be run over any Purdue clusters backed by Purdue CMS Tier-2 ope
 Purdue CMS front-end (fe00 and fe01) servers use hammer resources. These servers operate in a same way as CERN lxplus. Each user has 25Gb of memory allocation to install, save or run analysis. To login to any of the front-end machines, one should have an access to [Purdue Boiler key Two-Factor authentication](https://www.purdue.edu/apps/account/IAMO/BoilerKeyNew/Purdue_CareerAccount_BoilerKey_FAQ.jsp).
 
 `ssh -XY username@hammer.rcac.purdue.edu`
+
+You will either land on cms-fe00 or cms-fe01, depending on the machine load or the available resources.
+
+
+***
