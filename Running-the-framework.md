@@ -34,3 +34,8 @@ The output pickle file with this histogram detail is stored in `depot` at the pr
 
 ***
 ## Running the third step
+
+In the third step, we create the plots (in pdf or png format) and template root files which contains root histograms: `TH1f` or `TH2F`. The second step is performed with the scripts in `produceResults` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/produceResults).
+
+
+ 
