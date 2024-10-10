@@ -6,7 +6,7 @@ Here a more detailed description of the configuration files is given. These file
 
 * [**jec_parameters.py**](https://github.com/aman0404/Zprime-Dilepton/blob/main/config/jec_parameters.py) lists the name of the Jet energy corrections to be applied. The file consists of Run2 UL information and is taken from the JETMET POG. These files are locally stored in the `data` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/data/jec). More information about the recommendations can be found at the [JETMET POG twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/JECDataMC#Recommended_for_MC). 
 
-* [**parameters.py**](https://github.com/aman0404/Zprime-Dilepton/blob/main/config/parameters.py) lists the per-year luminosity, per-year golden json files, name of the triggers, b-tagging SFs, pileup files, muon POG SFs, MET filters and offline object selections. Besides this, the nanoAOD branches that are needed for offline analysis are also listed in the file. 
+* [**parameters.py**](https://github.com/aman0404/Zprime-Dilepton/blob/main/config/parameters.py) lists the per-year luminosity, per-year golden json files, name of the triggers, b-tagging SFs, pileup files, muon POG SFs, MET filters and offline object selections. Besides this, the nanoAOD branches that are needed for offline analysis are also listed in the file. Different SFs and json files are locally stored in the `data` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/data/jec). 
 
 * [**variables.py**](https://github.com/aman0404/Zprime-Dilepton/blob/main/config/variables.py)  contains the information on the binning and name of the histograms that need to be created in the final output. One such example is as follows.
 
