@@ -34,3 +34,8 @@ The details of the common analysis conda environment and the pre-installed packa
 `source /cvmfs/cms.cern.ch/cmsset_default.sh`
 
 `voms-proxy-init --voms cms --valid 192:0:0`
+
+
+`cvmfs` is set to run cms related commands such as dasgoclient etc. Remember to keep your proxy certificate at one place. For that, you can put the following line in your `.bashrc`. Please keep in mind that any symlinks to paths or pre-installed packages should not be added to `.bashrc` as it may overwrite some default paths and can interfere with the libraries.
+
+`export X509_USER_PROXY=/home/username/x509up_uXXXXXX
