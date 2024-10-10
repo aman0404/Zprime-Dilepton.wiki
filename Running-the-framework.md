@@ -8,3 +8,11 @@ A brief description of each of these is mentioned below.
 ## Output
 
 The output of this initial step is stored in pandas dataframe format and is written in `.parquet` files which can be read with `pandas` or `dask` dataframe.
+
+##Running the first step
+
+To run the first step, the `run_nanoProcessing.py` file is used. All the necessary libraries and output path is listed in this file. The data, bkg and signal samples are listed in this file. One can choose to run over any number of samples and make a selection in this file. To run over a specific year, `--year XXXX` argument can be passed. Similarly, `--label` defines the output directory. `--chunksize` defines the number of events to run with. This is used primarily for testing or debugging the code. `--maxchunks` defines the number of files per dataset to run on. 
+
+To run with 10 events in one file of 2018 DY MC:
+
+`python3 run_nanoProcessing.py -mch 1 -ch 10 -y 2018 -l testing_DY_MC_2018`
