@@ -19,5 +19,14 @@ To avoid entering password from a secure local machine, one can setup SSH keys t
 
 One can build analysis framework in a dedicated folder in the /home/username/ directory. To run the analysis framework, one need to setup the conda environment and install some libraries. Thanks to Purdue CMS computing team, a common analysis software is built which can be used without going through the tedious installation.
 
-The details of the common analysis conda environment and the pre-installed packages can be found [here](https://analysis-facility.physics.purdue.edu/en/latest/doc-software.html).
+The details of the common analysis conda environment and the pre-installed packages can be found [here](https://analysis-facility.physics.purdue.edu/en/latest/doc-software.html). The pre-installed conda environment can be set with the following commands on hammer machines.
 
+`source /etc/profile.d/modules.sh
+module --force purge
+module load anaconda/2020.11
+conda deactivate
+
+source activate /depot/cms/conda_envs/kaur214/hmumu_root
+
+source /cvmfs/cms.cern.ch/cmsset_default.sh
+voms-proxy-init --voms cms --valid 192:0:0`
