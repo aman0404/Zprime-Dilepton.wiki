@@ -29,7 +29,7 @@ To create a muon pt histogram for 2018 data:
 
 `python3 run_analysis.py -y 2018 -l testing_DY_MC_2018`
 
-The output pickle file with this histogram detail is stored in `depot` at the predefined path `testing_DY_MC_2018/stage2_histograms/mu1_pt/2018/` directory.
+The output pickle file with this histogram detail is stored in `depot` at the predefined path `testing_DY_MC_2018/stage2_histograms/mu1_pt/2018/`.
 
 
 ***
@@ -37,5 +37,13 @@ The output pickle file with this histogram detail is stored in `depot` at the pr
 
 In the third step, we create the plots (in pdf or png format) and template root files which contains root histograms: `TH1f` or `TH2F`. The second step is performed with the scripts in `produceResults` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/produceResults).
 
+A brief description of each of these scripts and their functionality is mentioned below. 
 
+To plot the muon pt for 2018 data:
+
+`python3 run_results.py -y 2018`
+
+This will save output plots in `plots` folder and root files in `depot` at the predefined path `testing_DY_MC_2018/stage3_templates/`.
+
+***
  
