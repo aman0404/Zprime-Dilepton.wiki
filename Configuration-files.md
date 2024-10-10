@@ -1,1 +1,3 @@
-Configuration files
+Here a more detailed description of the configuration files is given. The different files are stored in the [config](https://github.com/aman0404/Zprime-Dilepton/tree/main/config) folder. 
+
+* [cross_section.py](https://github.com/aman0404/Zprime-Dilepton/blob/main/config/cross_sections.py) lists the cross section of different MC background and signal samples. The name of the samples in this file should be consistent to the sample name in [datasets.py](https://github.com/aman0404/Zprime-Dilepton/blob/main/config/datasets.py) and [run file](https://github.com/aman0404/Zprime-Dilepton/blob/main/run_nanoProcessing.py).
