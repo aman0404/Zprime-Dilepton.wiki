@@ -7,15 +7,13 @@ The framework is written with COFFEA package and uses NANOAODSCHEMA or `coffea.n
 
 ***
 
+### Object level selections and corrections
+
 The main analysis code can be `processNano` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/processNano). The analysis (selections and output) is defined  `dimuon_processor.py` and `dielectron_processor.py`. The object level selections or related variables are defined in `muons.py`, `electrons.py` and `jets.py`. Weights and scale factor handling is defined in `weights.py`. Some mathematical functions such as four vector, deltaR, bbangle etc are defined in `utils.py`. 
 
 A brief description of each of these is mentioned below.
 
-## Output
-
-The output of this initial step is stored in pandas dataframe format and is written in `.parquet` files which can be read with `pandas` or `dask` dataframe.
-
-## Running the first step
+### Running the first step
 
 To run the first step which is analyzing the nanoAOD files, the `run_nanoProcessing.py` file is used. All the necessary libraries and output path is listed in this file. The data, bkg and signal samples are listed in this file. One can choose to run over any number of samples and make a selection in this file. To run over a specific year, `--year XXXX` argument can be passed. Similarly, `--label` defines the output directory. `--chunksize` defines the number of events to run with. This is used primarily for testing or debugging the code. `--maxchunks` defines the number of files per dataset to run on. 
 
@@ -23,11 +21,12 @@ To run with 10 events in one file of 2018 DY MC:
 
 `python3 run_nanoProcessing.py -mch 1 -ch 10 -y 2018 -l testing_DY_MC_2018`
 
-This will write an output parquet file in the `depot` or the given path in `testing_DY_MC_2018/stage1_output/DYJets/` directory.
+## Output
 
+The output of this initial step is stored in pandas dataframe format and is written in `.parquet` files which can be read with `pandas` or `dask` dataframe. The output parquet file will be written in the `depot` or the given path in `testing_DY_MC_2018/stage1_output/DYJets/` directory.
 
 ***
-## Running the second step
+### Running the second step
 
 The second step includes reading the output parquet files from the first step, apply event level selections and creating histograms. These histograms are written in `Hist` [format](https://pypi.org/project/hist/) and are stored in `pickle` format. The information stored in these pickle files is bin-by-bin with different weights applied. The scripts that are used to create these histograms can be found in `doAnalysis` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/doAnalysis). A brief description of these scripts is mentioned below.
 
@@ -40,7 +39,7 @@ The output pickle file with this histogram detail is stored in `depot` at the pr
 
 
 ***
-## Running the third step
+### Running the third step
 
 In the third step, we create the plots (in pdf or png format) and template root files which contains root histograms: `TH1f` or `TH2F`. The second step is performed with the scripts in `produceResults` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/produceResults).
 
