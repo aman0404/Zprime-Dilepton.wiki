@@ -2,7 +2,9 @@
 
 The `dimuon_processor.py` and `dielectron_processor.py` are the main scripts in which the analysis workflow is defined. In these scripts, we list out the object level selections, corrections and output variables that need to be stored. We read nanoaod events and convert them to pandas dataframes. For example, `hlt = ak.to_pandas(df.HLT[self.parameters["mu_hlt"]])` selects the rows (which are per-event) which pass the muon triggers. 
 
-The muon selections are defined as 
+### Object-level selections
+
+The muon selections are defined as:
 ```
 muons["selection"] = (
                 (muons.pt > self.parameters["muon_pt_cut"])
@@ -19,3 +21,30 @@ muons["selection"] = (
 
 where the cut values are defined in `config/parameters.py`. More details about the configuration files are listed [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Configuration-files)
 
+Similarly, jet selections are defined as:
+```
+jets.loc[
+            ((jets.pt > 20.0) & (abs(jets.eta) < 2.4) & (jets.jetId >= 2) & (jets.clean) & (jets.HEMVeto >= parameters["2018HEM_veto"][self.years])
+
+            ),
+            "selection",
+        ] = 1
+```
+
+followed by b-tagging selections:
+```
+        jets["bselection"] = 0
+        jets.loc[
+            (
+                (jets.pt > 20.0)
+                & (abs(jets.eta) < 2.4)
+                & (jets.btagDeepFlavB > parameters["UL_btag_medium"][self.years])
+                & (jets.jetId >= 2)
+                & (jets.clean)
+                & (jets.HEMVeto >= parameters["2018HEM_veto"][self.years])
+            ),
+            "bselection",
+        ] = 1
+```
+
+### Scale factor corrections and systematic uncertainties
