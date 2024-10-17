@@ -48,3 +48,5 @@ followed by b-tagging selections:
 ```
 
 ### Scale factor corrections and systematic uncertainties
+
+Several POG-recommended and analysis specific scale factors are applied. All these corrections are defined in `processNano/corrections` folder. The weights are then later added to the nominal weight (cross section and luminosity normalization) using `add_weight` function defined in `processNano/weights.py`. The beauty of this function is that one can handle if the weight applied should just be the nominal one or should be with up/down systematic uncertainty. The up/down systematic uncertainty column will then be added automatically separately in the output dataframe. For instance, 
