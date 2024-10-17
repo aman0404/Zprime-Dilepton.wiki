@@ -9,9 +9,10 @@ The framework is written with COFFEA package and uses NANOAODSCHEMA or `coffea.n
 
 ### Object level selections and corrections
 
-The main analysis code can be `processNano` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/processNano). The analysis (selections and output) is defined  `dimuon_processor.py` and `dielectron_processor.py`. The object level selections or related variables are defined in `muons.py`, `electrons.py` and `jets.py`. Weights and scale factor handling is defined in `weights.py`. Some mathematical functions such as four vector, deltaR, bbangle etc are defined in `utils.py`. 
+The main analysis code can be found `processNano` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/processNano). The analysis selections and output is defined  `dimuon_processor.py` and `dielectron_processor.py`. The object level selections or related variables are defined in `muons.py`, `electrons.py` and `jets.py`. Weights and scale factor handling is defined in `weights.py`. Some mathematical functions such as four vector, deltaR, bbangle etc are defined in `utils.py`. 
 
-A brief description of each of these is mentioned below.
+A brief description of each of these modules is provided [here]().
+
 
 ### Running the first step
 
