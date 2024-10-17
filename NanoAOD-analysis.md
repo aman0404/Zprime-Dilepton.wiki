@@ -75,4 +75,14 @@ The information/columns are added with standard pandas functionality. For instan
             output["year"] = int(self.year)
 ```
 
-To add lepton kinematics, `fill_muons` or `fill_electrons` functions are used which are defined in `processNano/muons.py` and `processNano/electrons.py`, respectively.
+To add lepton and jet kinematics, `fill_muons`, `fill_electrons`, `fill_jets` and `fill_bjets` functions are used which are defined in `processNano/muons.py`, `processNano/electrons.py`, and `jets.py`, respectively. The output dataframe is then updated as:
+```
+fill_muons(self, output, mu1, mu2, is_mc, self.year, weights)
+fill_jets(output, variables, Jets, is_mc=is_mc)
+fill_bjets(output, variables, bJets, muons, is_mc=is_mc)
+```
+
+A snapshot of output dataframe is provided below as an example.
+
+
+
