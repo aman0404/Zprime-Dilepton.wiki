@@ -1,2 +1,15 @@
 ## Step 1: Analysis of NanoAOD events
 
+The `dimuon_processor.py` and 'dielectron_processor.py' are the main scripts in which the analysis workflow is defined. In these scripts, we list out the object level selections, corrections and output variables that need to be stored. We read nanoaod events and convert them to pandas dataframes. For example, 'hlt = ak.to_pandas(df.HLT[self.parameters["mu_hlt"]])' selects the rows (which are per-event) which pass the muon triggers. The muon selections are defined as 'muons["selection"] = (
+                (muons.pt > self.parameters["muon_pt_cut"])
+                #(muons.pt_raw > self.parameters["muon_pt_cut"])
+                & (abs(muons.eta_raw) < self.parameters["muon_eta_cut"])
+                & (muons.tkRelIso < self.parameters["muon_iso_cut"])
+                & (muons[self.parameters["muon_id"]] > 0)
+                & (abs(muons.dxy) < self.parameters["muon_dxy"])
+                & (abs(muons.dz) < self.parameters["muon_dz"])
+                & (
+                    (muons.ptErr.values / muons.pt.values)
+                    < self.parameters["muon_ptErr/pt"]
+                )
+'
