@@ -21,7 +21,7 @@ To run with 10 events in one file of 2018 DY MC:
 
 `python3 run_nanoProcessing.py -mch 1 -ch 10 -y 2018 -l testing_DY_MC_2018`
 
-## Output
+### Output
 
 The output of this initial step is stored in pandas dataframe format and is written in `.parquet` files which can be read with `pandas` or `dask` dataframe. The output parquet file will be written in the `depot` or the given path in `testing_DY_MC_2018/stage1_output/DYJets/` directory.
 
