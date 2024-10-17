@@ -84,5 +84,7 @@ fill_bjets(output, variables, bJets, muons, is_mc=is_mc)
 
 A snapshot of output dataframe is provided below as an example.
 
+![](https://github.com/aman0404/Zprime-Dilepton/blob/main/output_dataframe.png)
+
 
 
