@@ -1,6 +1,8 @@
 ## General description
 
-The framework is written with COFFEA package and uses NANOAODSCHEMA or `coffea.nanoevents` to read and analyze events. The analysis is performed in mainly three steps. 
+The framework is written with COFFEA package and uses NANOAODSCHEMA or `coffea.nanoevents` to read and analyze events. The analysis is performed in mainly three steps, which include analyzing nanoevents, creating histograms and plotting the output histograms. The following workflow diagrams lists the major steps in the analysis.
+
+
 
 The main analysis code can be `processNano` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/processNano). The analysis (selections and output) is defined  `dimuon_processor.py` and `dielectron_processor.py`. The object level selections or related variables are defined in `muons.py`, `electrons.py` and `jets.py`. Weights and scale factor handling is defined in `weights.py`. Some mathematical functions such as four vector, deltaR, bbangle etc are defined in `utils.py`. 
 
