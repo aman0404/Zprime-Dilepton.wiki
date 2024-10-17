@@ -60,4 +60,19 @@ Similarly, all other necessary corrections and weights are applied in the analys
 
 ### Writing the output variables
 
+The necessary output variables such as muon/electron kinematics [for e.g. leading muon pT (`mu1_pt`), sub-leading muon pT (`mu2_pt`)], jet kinematics, b jet kinematics, dimuon kinematics and other event information, are written as columns to the output dataframe. 
 
+The dataframe is defined as:
+```
+output = pd.DataFrame(
+            {"run": df.run, "event": df.event, "luminosityBlock": df.luminosityBlock}
+        )
+```
+
+The information/columns are added with standard pandas functionality. For instance, to add dataset name and year in the output,
+```
+            output["dataset"] = dataset
+            output["year"] = int(self.year)
+```
+
+To add lepton kinematics, `fill_muons` or `fill_electrons` functions are used which are defined in `processNano/muons.py` and `processNano/electrons.py`, respectively.
