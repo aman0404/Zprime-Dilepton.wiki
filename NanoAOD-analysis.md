@@ -6,7 +6,6 @@ The muon selections are defined as
 ```
 muons["selection"] = (
                 (muons.pt > self.parameters["muon_pt_cut"])
-                #(muons.pt_raw > self.parameters["muon_pt_cut"])
                 & (abs(muons.eta_raw) < self.parameters["muon_eta_cut"])
                 & (muons.tkRelIso < self.parameters["muon_iso_cut"])
                 & (muons[self.parameters["muon_id"]] > 0)
@@ -17,3 +16,6 @@ muons["selection"] = (
                     < self.parameters["muon_ptErr/pt"]
                 )
 ```
+
+where the cut values are defined in `config/parameters.py`. More details about the configuration files are listed [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Configuration-files)
+
