@@ -2,7 +2,7 @@
 
 The framework is written with COFFEA package and uses NANOAODSCHEMA or `coffea.nanoevents` to read and analyze events. The analysis is performed in mainly three steps, which include analyzing nanoevents, creating histograms and plotting the output histograms. The following workflow diagrams lists the major steps in the analysis.
 
-![](https://github.com/aman0404/Zprime-Dilepton/blob/main/Flowchart_analysis_workflow.png){width=50}
+![](https://github.com/aman0404/Zprime-Dilepton/blob/main/Flowchart_analysis_workflow.png){: width="50%"}
 
 
 ***
