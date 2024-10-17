@@ -33,8 +33,8 @@ jets.loc[
 
 followed by b-tagging selections:
 ```
-        jets["bselection"] = 0
-        jets.loc[
+jets["bselection"] = 0
+jets.loc[
             (
                 (jets.pt > 20.0)
                 & (abs(jets.eta) < 2.4)
@@ -71,8 +71,8 @@ output = pd.DataFrame(
 
 The information/columns are added with standard pandas functionality. For instance, to add dataset name and year in the output,
 ```
-            output["dataset"] = dataset
-            output["year"] = int(self.year)
+output["dataset"] = dataset
+output["year"] = int(self.year)
 ```
 
 To add lepton and jet kinematics, `fill_muons`, `fill_electrons`, `fill_jets` and `fill_bjets` functions are used which are defined in `processNano/muons.py`, `processNano/electrons.py`, and `jets.py`, respectively. The output dataframe is then updated as:
