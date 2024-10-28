@@ -25,3 +25,4 @@ The network is validated with 20% of the sample while training to keep track of 
 
 ### Evaluating the network
 
+Before using the network in the main framework, the DNN score is plotted for different SM processes, signal model and data. Before unblinding, the DNN score is plotted for region below DNN cut of 0.6. The code to plot DNN output can be found [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/ML_study/dnn_output.py). 
