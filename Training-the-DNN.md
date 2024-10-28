@@ -36,4 +36,10 @@ Before using the network in the main framework, the DNN score is plotted for dif
 
 ### Applying DNN selection on control regions and signal regions
 
+Before using the DNN based selection for different control regions and signal regions, the network definition is saved [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/doAnalysis/dnn_eval_vtest.py). Please keep in mind that the network is trained separately for each data-taking year and dielectron/dimuon channels. Therefore, while applying the DNN selection, make sure to use the appropriate trained model. 
+
+The DNN cut is optimized based on best signal significance and is spanned from 0.50 to 0.90 to find the final selection. Based on the best signal selection, the selection of DNN score > 0.6 is considered as signal selection and the rest is considered for the ttbar control region.
+
+
+ 
 
