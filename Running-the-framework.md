@@ -27,6 +27,11 @@ To run with 10 events in one file of 2018 DY MC:
 The output of this initial step is stored in pandas dataframe format and is written in `.parquet` files which can be read with `pandas` or `dask` dataframe. The output parquet file will be written in the `depot` or the given path in `testing_DY_MC_2018/stage1_output/DYJets/` directory.
 
 ***
+
+### Getting the response matrices for TUnfolding
+
+Once the output from the first step is ready, the parquet files can be read using `pandas` library to create any sorts of histograms. The complete instructions to produce 2D response matrices can be found at the [response matrices wiki]().
+
 ### Running the second step
 
 The second step includes reading the output parquet files from the first step, apply event level selections and creating histograms. These histograms are written in `Hist` [format](https://pypi.org/project/hist/) and are stored in `pickle` format. The information stored in these pickle files is bin-by-bin with different weights applied. The scripts that are used to create these histograms can be found in `doAnalysis` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/doAnalysis). A brief description of these scripts is mentioned below.
