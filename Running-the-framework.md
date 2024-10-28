@@ -14,7 +14,7 @@ The main analysis code can be found `processNano` [folder](https://github.com/am
 A brief description of each of these modules is provided [here](https://github.com/aman0404/Zprime-Dilepton/wiki/NanoAOD-analysis).
 
 
-### Running the first step
+### 1. Running the first step
 
 To run the first step which is analyzing the nanoAOD files, the `run_nanoProcessing.py` file is used. All the necessary libraries and output path is listed in this file. The data, bkg and signal samples are listed in this file. One can choose to run over any number of samples and make a selection in this file. To run over a specific year, `--year XXXX` argument can be passed. Similarly, `--label` defines the output directory. `--chunksize` defines the number of events to run with. This is used primarily for testing or debugging the code. `--maxchunks` defines the number of files per dataset to run on. 
 
@@ -32,7 +32,14 @@ The output of this initial step is stored in pandas dataframe format and is writ
 
 Once the output from the first step is ready, the parquet files can be read using `pandas` library to create any sorts of histograms. The complete instructions to produce 2D response matrices can be found at the [response matrices wiki]().
 
-### Running the second step
+***
+
+### Training the DNN 
+The analysis applies an additional selection based on DNN score in 1b and 2b channels. The DNN is trained to suppress ttbar-like events using different kinematic variables. More details on the training, testing and evaluating the DNN can be found at the [DNN wiki page]().
+
+***
+
+### 2. Creating the output histograms
 
 The second step includes reading the output parquet files from the first step, apply event level selections and creating histograms. These histograms are written in `Hist` [format](https://pypi.org/project/hist/) and are stored in `pickle` format. The information stored in these pickle files is bin-by-bin with different weights applied. The scripts that are used to create these histograms can be found in `doAnalysis` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/doAnalysis). A brief description of these scripts is mentioned below.
 
@@ -45,7 +52,7 @@ The output pickle file with this histogram detail is stored in `depot` at the pr
 
 
 ***
-### Running the third step
+### 3. Plotting the histograms
 
 In the third step, we create the plots (in pdf or png format) and template root files which contains root histograms: `TH1f` or `TH2F`. The second step is performed with the scripts in `produceResults` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/produceResults).
 
