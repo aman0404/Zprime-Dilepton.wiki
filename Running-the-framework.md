@@ -35,7 +35,7 @@ The analysis applies an additional selection based on DNN score in 1b and 2b cha
 
 ### 1.2 Getting the response matrices for TUnfolding
 
-Once the output from the first step is ready, the parquet files can be read using `pandas` library to create any sorts of histograms. The complete instructions to produce 2D response matrices can be found at the [response matrices wiki](https://github.com/aman0404/Zprime-Dilepton/wiki/Getting-the-response-matrices).
+Once the output from the first step is ready and the DNN is trained, the parquet files can be read using `pandas` library to create any sorts  of histograms. The complete instructions to produce 2D response matrices can be found at the [response matrices wiki](https://github.com/aman0404/Zprime-Dilepton/wiki/Getting-the-response-matrices).
 
 ***
 
