@@ -8,6 +8,8 @@ In the final state consisting 1 and >= 2 b-tagged jets, the ttbar background has
 
 As the background contribution is consistent when two lepton are in barrel (barrel-barrel) or at least one lepton is in endcap (barrel-endcap) regions, the network is trained on events inclusive in pseudorapidity regions and with at least one b jet, to have enough events for training and testing. 
 
+***
+
 ###  Training the network
 
 The network is trained using `pytorch` libraries. An option is given while training the network to run on `GPU`, if available.
@@ -18,13 +20,20 @@ The complete training code can be found [here](https://github.com/aman0404/Zprim
 
 For the training the network, the ttbar and single top processes are considered as background and the signal samples with mass ranging from 200 GeV to Infinity are considered as signal. The network is trained to classify for the signal and background events using the binary cross entropy classifier function. For training the network, 80% of the total sample has been selected whereas, remaining 20% has been chosen for the validation. The network has been set to have four hidden layers with 128, 64, 32 and 16 nodes in each layer. The network has been trained to 20 epochs, where it reaches the minimum validation loss. To avoid overtraining and overfitting, we have kept the network rather simple with only four layers. The learning rate is varied at each epoch using exponential decay scheduler and is gradually decreasing. This helps the model converge more effectively and finds a good balance between fast initial convergence and fine-tuning as training progresses. 
 
+***
 
 ### Testing the network
 
 The network is validated with 20% of the sample while training to keep track of the validation loss. Besides this, the network performance i.e. AUC and ROC curve,  is tested with other signal scenarios and it was found consistent across different signal models. The code to test the trained network with different signal scenario can be found [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/ML_study/ROC_eval.py).
 
+***
+
 ### Evaluating the network
 
 Before using the network in the main framework, the DNN score is plotted for different SM processes, signal model and data. Before unblinding, the DNN score is plotted for region below DNN cut of 0.6. The code to plot DNN output can be found [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/ML_study/dnn_output.py). 
 
+***
+
 ### Applying DNN selection on control regions and signal regions
+
+
