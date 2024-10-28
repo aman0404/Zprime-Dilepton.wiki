@@ -28,16 +28,17 @@ The output of this initial step is stored in pandas dataframe format and is writ
 
 ***
 
-### 1.1 Getting the response matrices for TUnfolding
+### 1.1 Training the DNN 
+The analysis applies an additional selection based on DNN score in 1b and 2b channels. The DNN is trained to suppress ttbar-like events using different kinematic variables. More details on the training, testing and evaluating the DNN can be found at the [DNN wiki page](https://github.com/aman0404/Zprime-Dilepton/wiki/Training-the-DNN).
+
+***
+
+### 1.2 Getting the response matrices for TUnfolding
 
 Once the output from the first step is ready, the parquet files can be read using `pandas` library to create any sorts of histograms. The complete instructions to produce 2D response matrices can be found at the [response matrices wiki](https://github.com/aman0404/Zprime-Dilepton/wiki/Getting-the-response-matrices).
 
 ***
 
-### 1.2 Training the DNN 
-The analysis applies an additional selection based on DNN score in 1b and 2b channels. The DNN is trained to suppress ttbar-like events using different kinematic variables. More details on the training, testing and evaluating the DNN can be found at the [DNN wiki page](https://github.com/aman0404/Zprime-Dilepton/wiki/Training-the-DNN).
-
-***
 
 ### 2. Creating the output histograms
 
