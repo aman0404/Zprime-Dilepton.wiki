@@ -38,7 +38,20 @@ Before using the network in the main framework, the DNN score is plotted for dif
 
 Before using the DNN based selection for different control regions and signal regions, the network definition is saved [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/doAnalysis/dnn_eval_vtest.py). Please keep in mind that the network is trained separately for each data-taking year and dielectron/dimuon channels. Therefore, while applying the DNN selection, make sure to use the appropriate trained model. 
 
-The DNN cut is optimized based on best signal significance and is spanned from 0.50 to 0.90 to find the final selection. Based on the best signal selection, the selection of DNN score > 0.6 is considered as signal selection and the rest is considered for the ttbar control region.
+The DNN cut is optimized based on best signal significance and is spanned from 0.5 to 0.9 to find the final selection. Based on the best signal selection, the selection of DNN score > 0.6 is considered as signal selection and the rest is considered for the ttbar control region.
+
+The trained model is imported in the `doAnalysis/categorizer.py` script as follows:
+
+`from doAnalysis.dnn_eval_vtest import model_eval`
+
+and the signal selection is applied for 1b and 2b channels as follows:
+
+`scores = model_eval(df)`
+`df.loc[((df["nbjets"] == 1) & (df["scores"] > 0.6) & (df.bjet1_mb1_dR == True) & (df.bjet1_mb2_dR == True)), "channel"] = "1b"`
+`df.loc[((df["nbjets"] >= 2) & (df["scores"] > 0.6) & (df.bjet1_mb1_dR == True) & (df.bjet1_mb2_dR == True) & (df.bjet2_mb1_dR == True) & (df.bjet2_mb2_dR == True)), "channel"] = "2b"`
+
+For the control region selection, the cut `df["scores"] > 0.6` can be inverted to `df["scores"] < 0.6`.
+
 
 
  
