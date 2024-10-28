@@ -47,10 +47,12 @@ The trained model is imported in the `doAnalysis/categorizer.py` script as follo
 and the signal selection is applied for 1b and 2b channels as follows:
 
 `scores = model_eval(df)`
+
 `df.loc[((df["nbjets"] == 1) & (df["scores"] > 0.6) & (df.bjet1_mb1_dR == True) & (df.bjet1_mb2_dR == True)), "channel"] = "1b"`
+
 `df.loc[((df["nbjets"] >= 2) & (df["scores"] > 0.6) & (df.bjet1_mb1_dR == True) & (df.bjet1_mb2_dR == True) & (df.bjet2_mb1_dR == True) & (df.bjet2_mb2_dR == True)), "channel"] = "2b"`
 
-For the control region selection, the cut `df["scores"] > 0.6` can be inverted to `df["scores"] < 0.6`.
+For the control region selection, the cut `df["scores"] > 0.6` can be inverted to `df["scores"] < 0.6`. This would create histograms for 1b and 2b regions with this DNN based selection. More details on creating the histograms can be found [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Running-the-framework).
 
 
 
