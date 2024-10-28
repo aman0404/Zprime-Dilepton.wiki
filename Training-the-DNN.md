@@ -21,6 +21,7 @@ For the training the network, the ttbar and single top processes are considered 
 
 ### Testing the network
 
-The network is validated with 20% of the sample while training to keep track of the validation loss. Besides this, the network performance i.e. AUC and ROC curve,  is tested with other signal scenarios and it was found consistent across different signal models.
+The network is validated with 20% of the sample while training to keep track of the validation loss. Besides this, the network performance i.e. AUC and ROC curve,  is tested with other signal scenarios and it was found consistent across different signal models. The code to test the trained network with different signal scenario can be found [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/ML_study/ROC_eval.py)
 
 ### Evaluating the network
+
