@@ -14,6 +14,8 @@ The network is trained using `pytorch` libraries. An option is given while train
 
 `device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')`
 
+The complete training code can be found [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/ML_study/simple_train.py)
+
 For the training the network, the ttbar and single top processes are considered as background and the signal samples with mass ranging from 200 GeV to Infinity are considered as signal. The network is trained to classify for the signal and background events using the binary cross entropy classifier function. For training the network, 80% of the total sample has been selected whereas, remaining 20% has been chosen for the validation. The network has been set to have four hidden layers with 128, 64, 32 and 16 nodes in each layer. The network has been trained to 20 epochs, where it reaches the minimum validation loss. To avoid overtraining and overfitting, we have kept the network rather simple with only four layers. The learning rate is varied at each epoch using exponential decay scheduler and is gradually decreasing. This helps the model converge more effectively and finds a good balance between fast initial convergence and fine-tuning as training progresses. 
 
 
