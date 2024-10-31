@@ -27,6 +27,7 @@ To run the first step which is analyzing the nanoAOD files, the `run_nanoProcess
 
 To run ttbar emu control region, a different processor or script is used, named as `emu_processor.py` in the processNano. Therefore, to run emu control region, ``--channel`` can be set to emu. To run fake dimuon in signal region, ``--channel`` can be set to fake_mu and for fake dielectron in signal region, ``--channel`` can be set to fake_el.
 
+Note that this step doesn't delete already existing files. Therefore, if you are rerunning, make sure delete the output from the previous step.
 
 To run with 10 events in one file of 2018 DY MC:
 
@@ -57,6 +58,8 @@ The second step includes reading the output parquet files from the first step, a
 If you are running for dimuon channel (signal region/fake, DY CR), `--flavor` or `-f` can be set to mu
 If you are running for dielectron channel (signal region/fake, DY CR), `--flavor` or `-f` can be set to el
 If you are running for emu channel (ttbar CR), `--flavor` or `-f` can be set to emu
+
+Note that the DNN selection is applied in all the channels. If you need to turn of the DNN cut, please edit lines in `doAnalysis/categorizer.py` 
 
 To create a muon pt histogram for 2018 data:
 
