@@ -23,7 +23,7 @@ To run ttbar emu control region, a different processor or script is used, named 
 
 To run with 10 events in one file of 2018 DY MC:
 
-`python3 run_nanoProcessing.py -mch 1 -ch 10 -y 2018 -l testing_DY_MC_2018 -ch mu` 
+`python3 run_nanoProcessing.py -mch 1 -ch 10 -y 2018 -l testing_DY_MC_2018 -cl mu` 
 
 ### Output
 
