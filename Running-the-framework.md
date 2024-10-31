@@ -11,6 +11,8 @@ For debugging purposes or to run over few events, one may not need a dask cluste
 
 To setup the dask cluster on Analysis Facility, please follow these [instructions](https://analysis-facility.physics.purdue.edu/en/latest/guide-dask.html). 
 
+Make sure to change the `global_path` in each of the following files to save your output at a desired location.
+
 ***
 
 ### Object level selections and corrections
