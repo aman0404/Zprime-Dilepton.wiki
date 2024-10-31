@@ -54,10 +54,13 @@ Once the output from the first step is ready and the DNN is trained, the parquet
 
 The second step includes reading the output parquet files from the first step, apply event level selections and creating histograms. These histograms are written in `Hist` [format](https://pypi.org/project/hist/) and are stored in `pickle` format. The information stored in these pickle files is bin-by-bin with different weights applied. The scripts that are used to create these histograms can be found in `doAnalysis` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/doAnalysis). A brief description of these scripts is mentioned below.
 
+If you are running for dimuon channel (signal region/fake, DY CR), `--flavor` or `-f` can be set to mu
+If you are running for dielectron channel (signal region/fake, DY CR), `--flavor` or `-f` can be set to el
+If you are running for emu channel (ttbar CR), `--flavor` or `-f` can be set to emu
 
 To create a muon pt histogram for 2018 data:
 
-`python3 run_analysis.py -y 2018 -l testing_DY_MC_2018`
+`python3 run_analysis.py -y 2018 -l testing_DY_MC_2018 -f mu -sl 36259`
 
 The output pickle file with this histogram detail is stored in `depot` at the predefined path `testing_DY_MC_2018/stage2_histograms/mu1_pt/2018/`.
 
