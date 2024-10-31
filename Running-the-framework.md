@@ -13,6 +13,12 @@ The main analysis code can be found `processNano` [folder](https://github.com/am
 
 A brief description of each of these modules is provided [here](https://github.com/aman0404/Zprime-Dilepton/wiki/NanoAOD-analysis).
 
+*** 
+
+The instructions to setup the conda environment to run this framework are listed [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Installation).
+For debugging purposes or to run over few events, one may not need a dask cluster. In case this is big run, please follow [these]() instructions to setup dask cluster on hammer. 
+
+To setup the dask cluster on Analysis Facility, please follow these [instructions](https://analysis-facility.physics.purdue.edu/en/latest/guide-dask.html). 
 
 ### 1. Running the first step
 
