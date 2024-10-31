@@ -7,7 +7,7 @@ The framework is written with COFFEA package and uses NANOAODSCHEMA or `coffea.n
 
 ### Important message
 The instructions to setup the conda environment to run this framework are listed [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Installation).
-For debugging purposes or to run over few events, one may not need a dask cluster. In case this is big run, please follow [these]() instructions to setup dask cluster on hammer. 
+For debugging purposes or to run over few events, one may not need a dask cluster. In case this is big run, please follow [these instructions](https://github.com/aman0404/Zprime-Dilepton/wiki/Job-parallelization) to setup dask cluster on hammer. 
 
 To setup the dask cluster on Analysis Facility, please follow these [instructions](https://analysis-facility.physics.purdue.edu/en/latest/guide-dask.html). 
 
