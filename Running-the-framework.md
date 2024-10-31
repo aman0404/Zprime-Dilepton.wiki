@@ -79,7 +79,9 @@ To plot the muon pt for 2018 data:
 
 `python3 run_results.py -y 2018 -l testing_DY_MC_2018 -f mu -sl 38531`
 
-This will save output plots in `plots` folder and root files in `depot` at the predefined path `testing_DY_MC_2018/stage3_templates/`.
+This will save output plots in `plots` folder.
+
+If you need to save the root histograms, switch the boolean `save_templates` to True in `run_results.py`. The output root histograms will be written in files and will get stored in `depot` at the predefined path `testing_DY_MC_2018/stage3_templates/`.
 
 ***
  
