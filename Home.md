@@ -10,9 +10,11 @@ If you have suggestions or need more information, please contact Amandeep Kaur (
 
 * The analysis workflow is efficiently parallelised using [dask/distributed](https://github.com/dask/distributed) with either a local cluster (uses CPUs on the same node where the job is launched), or a distributed Slurm cluster initialized over multiple computing nodes. The instructions for the Dask client initialization in both modes can be found [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/docs/dask_client.md) and [here](https://analysis-facility.physics.purdue.edu/en/latest/guide-dask.html).
 
-## Installation
+### Prerequisites
 
 Instructions on how to get and set up your computing accounts, and the Analyzer framework that runs over NanoAOD samples can be found in the [Installation page](https://github.com/aman0404/Zprime-Dilepton/wiki/Installation).
+
+##Running the framework
 
 At the moment we run our framework at the Purdue cluster and [Purdue Analysis Facility](https://analysis-facility.physics.purdue.edu/en/latest/). Instructions on how to run the Analyzer framework can be found at the [Job Submission wiki page](https://github.com/aman0404/Zprime-Dilepton/wiki/Running-the-framework).
 
