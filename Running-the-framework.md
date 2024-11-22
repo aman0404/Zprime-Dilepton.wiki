@@ -64,6 +64,12 @@ To unfold the DY+jets MC distributions, the reco-level mass distribution from DY
 
 ### 1.4 Plotting the flavor ratio
 
+Once we get the unfolded mass distributions, the distributions are corrected for detector acceptance and efficiency differences in dimuon and dielectron channels by comparing the unfolded distributions and getting a normalization factor from 200-400 GeV mass range. To plot the ratio of unfolded mass distributions, please run this [script](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/fratio_mc_bb.C). The data and DY MC curves are fitted with polynomial of degree 0 from mass 200-400 GeV to get the normalization factor for data and DY MC. Please note that the normalization factor is different for different b jet channels and pseudorapidity regions. To get the combined flavor ratio, the unfolded distributions can be added to extract the combined normalization factor.
+
+Once this normalization factor is determined, divide the entire unfolded distribution with this for data and MC separately. This has been used in [these](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v3_sys_band_fratio_double_bb.C) plotting scripts. Here are plotting scripts to get different version of plots:
+
+``[v3_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v3_sys_band_fratio_double_bb.C)`` , ``v4_sys_band_fratio_double_bb.C``, and ``golden_sys_band_fratio_double_bb.C``.
+
 
 ***
 
