@@ -22,6 +22,5 @@ Some notes that can help you with troubleshooting from previous versions of the 
 
 ***
 
-## Configuration files
-A detailed description of the options in each configuration file can be found in the [Configuration files page](https://github.com/aman0404/Zprime-Dilepton/wiki/Configuration-files).
+
 
