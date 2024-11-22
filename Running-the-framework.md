@@ -74,6 +74,9 @@ Once this normalization factor is determined, divide the entire unfolded distrib
 
 ### 1.5 Plotting the acceptance times efficiency
 
+To run the first step which is analyzing the nanoAOD files, the run_nanoProcessing.py file is used. All the necessary libraries and output path is listed in this file. The data, bkg and signal samples are listed in this file. One can choose to run over any number of samples and make a selection in this file. To run over a specific year, --year XXXX argument can be passed. Similarly, --label defines the output directory. --chunksize defines the number of events to run with. This is used primarily for testing or debugging the code. --maxchunks defines the number of files per dataset to run on. To run for dimuon selections, --channel can be set to mu and for dielectron selections, it can be set to el. Note that this is for running dimuon and dielectron with signal region and DY control region.
+
+To run ttbar emu control region, a different processor or script is used, named as emu_processor.py in the processNano. Therefore, to run emu control region, --channel can be set to emu. To run fake dimuon in signal region, --channel can be set to fake_mu and for fake dielectron in signal region, --channel can be set to fake_el.
 
 ***
 
