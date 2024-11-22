@@ -68,8 +68,7 @@ Once we get the unfolded mass distributions, the distributions are corrected for
 
 Once this normalization factor is determined, divide the entire unfolded distribution with this for data and MC separately. This has been used in [these](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v3_sys_band_fratio_double_bb.C) plotting scripts. Here are plotting scripts to get different version of plots:
 
-[v3_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v3_sys_band_fratio_double_bb.C) , [v4_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v4_sys_band_fratio_double_bb.C), and [golden_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/golden_sys_band_fratio_double_bb.C)
-
+[v3_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v3_sys_band_fratio_double_bb.C) , [v4_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/v4_sys_band_fratio_double_bb.C), and [golden_sys_band_fratio_double_bb.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/unfolding/golden_sys_band_fratio_double_bb.C).
 
 ***
 
