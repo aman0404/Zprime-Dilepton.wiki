@@ -61,7 +61,13 @@ The unfolding procedure is performed with ROOT TUnfold package. In this procedur
 To unfold the DY+jets MC distributions, the reco-level mass distribution from DY+jets MC is used. To unfold data, we subtract all non-DY+jets backgrounds from data and unfold the resulting mass distributions. Since in the response matrix, the gen-level information is on Y-axis, we use ``kHistMapOutputVert`` . The systematic uncertainties affecting the mass distribution are muon mass scale, muon momentum resolution, muon reconstruction, and electron energy scale. As explained in the previous section, alternate response matrices are generated corresponding to these systematic effects and are passed at the unfolding step using ``AddSysError`` function. The resulting error matrix is then read and the systematic error information is stored as 1D histograms in the output root files. The chi2 (a.k.a bottom-line) test is performed to validate the unfolding procedure using the ``Chi2Test`` function and can be found in the same scripts. The gen-level mass distribution is stored in the output root files to perform the closure test, in which the unfolded mass distribution is compared with the gen-level mass distribution and the ratio of the two is expected to be unity. The scripts to run the closure test can be found [here](https://github.com/aman0404/Zprime-Dilepton/tree/main/misc_scripts/unfolding). It is important to perform these checks for all b jet categories and pseudorapidity regions.
 
 ***
-### 1.4 Plotting the acceptance times efficiency
+
+### 1.4 Plotting the flavor ratio
+
+
+***
+
+### 1.5 Plotting the acceptance times efficiency
 
 
 ***
