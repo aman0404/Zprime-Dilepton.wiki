@@ -16,7 +16,7 @@ Instructions on how to get and set up your computing accounts, and the Analyzer 
 
 ## Running the framework
 
-At the moment we run our framework at the Purdue cluster and [Purdue Analysis Facility](https://analysis-facility.physics.purdue.edu/en/latest/). Instructions on how to run the Analyzer framework can be found at the [Job Submission wiki page](https://github.com/aman0404/Zprime-Dilepton/wiki/Running-the-framework).
+At the moment we run our framework at the Purdue cluster and [Purdue Analysis Facility](https://analysis-facility.physics.purdue.edu/en/latest/). **Instructions on how to run the Analyzer framework can be found at the [Job Submission wiki page](https://github.com/aman0404/Zprime-Dilepton/wiki/Running-the-framework).**
 
 Some notes that can help you with troubleshooting from previous versions of the framework can be found [here](https://github.com/aman0404/Zprime-Dilepton/wiki/Troubleshooting).
 
