@@ -14,7 +14,9 @@ For >=1b region, the DNN based selection is applied on top of signal region sele
 
 The slurm node can be specified using -sl label. The pseudorapidity region can be specified using -r label.
 
-`python3 `
+For example, to create response matrix for dimuon 0b channel (BB region):
+
+`python3 response_matrix.py -sl xxxxx -r bb `
 
 
 
