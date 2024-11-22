@@ -56,6 +56,9 @@ Once the output from the first step is ready and the DNN is trained, the parquet
 ***
 
 ### 1.3 Unfolding and closure tests
+The unfolding procedure is performed with ROOT TUnfold package. In this procedure, we read the reco-level mass distributions for different channels per data-taking year and correct them for bin-by-bin migration effects using the response matrices. All the unfolding scripts can be found [here](https://github.com/aman0404/Zprime-Dilepton/tree/main/misc_scripts/unfolding). Please note that these scripts are for 2018. Update the scripts to read other data-taking years. 
+
+To unfold the DY+jets MC distributions, the reco-level mass distribution from DY+jets MC is used. To unfold data, we subtract all non-DY+jets backgrounds from data and unfold the resulting mass distributions. Since in the response matrix, the gen-level information is on Y-axis, we use ``kHistMapOutputVert`` . The systematic uncertainties affecting the mass distribution are muon mass scale, muon momentum resolution, muon reconstruction, and electron energy scale. As explained in the previous section, alternate response matrices are generated corresponding to these systematic effects and are passed at the unfolding step using ``AddSysError`` function. The resulting error matrix is then read and the systematic error information is stored as 1D histograms in the output root files. 
 
 ***
 ### 1.4 Plotting the acceptance times efficiency
