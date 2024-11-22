@@ -9,8 +9,12 @@ During unfolding step, different systematic uncertainties are passed as an alter
 
 For >=1b region, the DNN based selection is applied on top of signal region selections applied in stage 1. Due to low statistics in 2b region, 1b and 2b region are combined and therefore response matrices for >=1b region are created. Here as well, the network is imported and a selection with DNN score > 0.6 is applied.
 
+*** 
+### Instructions to run the scripts
 
+The slurm node can be specified using -sl label. The pseudorapidity region can be specified using -r label.
 
+`python3 `
 
 
 
