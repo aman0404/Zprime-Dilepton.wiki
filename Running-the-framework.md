@@ -82,8 +82,19 @@ Plotting scripts for the acceptance times efficiency (muon channel):  [Here](htt
 
 Plotting scripts for the acceptance times efficiency (electron channel):  [Here](https://github.com/aman0404/Zprime-Dilepton/tree/main/misc_scripts/acc_eff_elec)
 
+The acceptance times efficiency is plotted in different stages to understand the effect of each selection. The acceptance times efficiency of selecting two muons in a given detector region and with high pT muon ID and trigger can be plotted with [plot_acc_eff.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/acc_eff_muon/plot_acc_eff.C). Here, the denominator is total number of events and numerator is events passing detector acceptance and muon selection.
 
+Similarly, the acceptance times efficiency of selecting two muons with accepting two jets in a given detector region can be plotted with [plot_jet_acc.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/acc_eff_muon/plot_jet_acc.C). 
 
+acceptance times efficiency for selecting two muons and vetoing b jets (0b channel): [plot_jet_acc_eff.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/acc_eff_muon/plot_jet_acc_eff.C).
+
+acceptance times efficiency for selecting two muons and selecting 1 b jet (1b channel): [plot_jet_acc_eff_1b.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/acc_eff_muon/plot_jet_acc_eff_1b.C)
+
+acceptance times efficiency for selecting two muons and selecting at least two b jets (2b channel): [plot_jet_acc_eff_2b.C](https://github.com/aman0404/Zprime-Dilepton/blob/main/misc_scripts/acc_eff_muon/plot_jet_acc_eff_2b.C)
+
+The scripts for plotting the acceptance times efficiency in electron channel are named in a similar way as muon channel.
+
+Please note that the acceptance times efficiency is plotted for Barrel-Barrel and Barrel-Endcap regions separately. Please modify the scripts to add dedicated input files.
 ***
 
 
