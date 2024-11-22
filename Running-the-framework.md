@@ -15,6 +15,9 @@ Make sure to change the `global_path` in each of the following files to save you
 
 ***
 
+### Configuration files
+A detailed description of the options in each configuration file can be found in the [Configuration files page](https://github.com/aman0404/Zprime-Dilepton/wiki/Configuration-files).
+
 ### Object level selections and corrections
 
 The main analysis code can be found `processNano` [folder](https://github.com/aman0404/Zprime-Dilepton/tree/main/processNano). The analysis selections and output is defined  `dimuon_processor.py` and `dielectron_processor.py`. The object level selections or related variables are defined in `muons.py`, `electrons.py` and `jets.py`. Weights and scale factor handling is defined in `weights.py`. Some mathematical functions such as four vector, deltaR, bbangle etc are defined in `utils.py`. 
