@@ -76,7 +76,13 @@ Once this normalization factor is determined, divide the entire unfolded distrib
 
 The files with acceptance cuts and ID and trigger efficiency cuts are produced with [dielectron_eff_processor.py](https://github.com/aman0404/Zprime-Dilepton/blob/main/processNano/dielectron_eff_processor.py) and [dimuon_eff_processor.py](https://github.com/aman0404/Zprime-Dilepton/blob/main/processNano/dimuon_eff_processor.py) scripts. To run these scripts, the run_nanoProcessing.py file is used with label --eff_mu and --eff_el labels for dimuon and dielectron respectively. The data, bkg and signal samples are listed in this file. One can choose to run over any number of samples and make a selection in this file. To run over a specific year, --year XXXX argument can be passed.
 
-The output parquet files can be used to create histograms with acceptance and efficiency selections. The acceptance times efficiency can be be plotted with the following scripts. 
+The output parquet files can be used to create histograms with acceptance and efficiency selections (These scripts need to be added). Finally, the acceptance times efficiency can be plotted with the following scripts. 
+
+Plotting scripts for the acceptance times efficiency (muon channel):  [Here](https://github.com/aman0404/Zprime-Dilepton/tree/main/misc_scripts/acc_eff_muon)
+
+Plotting scripts for the acceptance times efficiency (electron channel):  [Here](https://github.com/aman0404/Zprime-Dilepton/tree/main/misc_scripts/acc_eff_elec)
+
+
 
 ***
 
