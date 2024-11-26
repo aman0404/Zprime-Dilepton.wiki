@@ -132,3 +132,7 @@ If you need to save the root histograms, switch the boolean `save_templates` to 
 
 ***
  
+### Limit calculation
+
+The analysis uses the CMS combine tool to estimate the limits with Bayesian techniques. The limits are estimated
+separately for dielectron and dimuon events, each time combining all data-taking years and pseudorapidity categories. The limits are estimated for each b jet final state for sensitivity studies and for combined b jet final states to get the total limit for a particular signal model. The detailed description of the limit calculation framework is given [here]().
