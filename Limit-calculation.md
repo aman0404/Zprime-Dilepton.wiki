@@ -1,1 +1,1 @@
-limit calculation 
+This framework is used to create shape-based datacards and to estimate the limits for different signal models. The datacards are created by just reading the signal region output histograms for different backgrounds, signals and data. The functionality to create datacards is pretty straightforward and is described below in detail.
