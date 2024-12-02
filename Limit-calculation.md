@@ -12,5 +12,22 @@ The datacards are created by just reading the signal region output histograms fo
 
 For this analysis, the events are divided into different b jet final states (0b, 1b, and 2b) and in pseudorapidity regions (BB and BE). These categories are present in dimuon and dielectrons channels. In addition to this, the events are divided in different data-taking years such as 2016pre, 2016post, 2017 and 2018. Therefore, the datacards are created for each of these categories per channel. The datacards are shape-based datacard and the final fit variable is dilepton invariant mass distribution. Therefore, in the last step of the analysis, the dilepton mass distributions for data and all the contributing backgrounds with their systematic uncertainties are stored in per data-taking year, per b jet multiplicity, and per BB/BE region. 
 
-For example, these root files are named as 0b_bb_2018.root and so on. The `https://github.com/aman0404/Zprime-Dilepton/blob/main/limit_calculation/createInputs.py` script reads these root files and create histograms with desired binning and different systematic uncertainties.
+For example, these root files are named as 0b_bb_2018.root and so on. The `createInputs.py` [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/limit_calculation/createInputs.py`) script reads these root files and create histograms with desired binning and different systematic uncertainties.
+
+The `createHistogramsCI` function creates input histograms for constructive interference in bbll signal, where no special treatment to signal model is performed.  The same function is used to create input histograms for datacards in bsll signal.
+
+The `createHistogramsIntCI` function creates the input histograms to estimate the limits for destructive interference in bbll signal, where a bit different methodology based on the [physics model](https://cms-analysis.github.io/HiggsAnalysis-CombinedLimit/part2/physicsmodels/#signal-background-interference). In this physics model, three terms are needed to estimate the limits when there is interference between signal and background.
+
+* Pure signal term (S)
+* Pure background term (B)
+* Pure interference term  (I)
+
+In our analysis, the signal sample for destructive interference consists of SM DY component besides the signal and the interference terms to get the total positive cross section for higher lambda values where interference term becomes dominant. Therefore, these terms are produced in the following way:
+
+* Pure signal term = [Destructive signal (Signal + interference + LO DY) + Constructive signal (Signal + interference) - DY]/2
+* Pure background term =  SM DY produced at LO with same signal mass-bins as input signal samples
+* Pure interference term  = Destructive signal (Signal + interference + LO DY)  - LO DY + NNLO DY
+
+
+
 
