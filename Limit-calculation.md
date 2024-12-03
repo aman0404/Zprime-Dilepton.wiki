@@ -28,6 +28,11 @@ In our analysis, the signal sample for destructive interference consists of SM D
 * Pure background term =  SM DY produced at LO with same signal mass-bins as input signal samples
 * Pure interference term  = Destructive signal (Signal + interference + LO DY)  - LO DY + NNLO DY
 
+Therefore, the datacards are produced with these input histograms for the destructive interference samples and are used as an input to the physics model mentioned above while estimating the limits. 
 
+
+The `createSingleBinCI` function is used to create datacard inputs above a certain mass threshold where the output mass histograms are above a certain mass threshold and are used to estimate limits as a function of mass threshold. 
+
+Finally, all these functions are called in this main script `runInterpretation.py`. To produce datacards for the dimuon channel, `cfgs/scanConfiguration_mumu_2LB.py` is used to define the choice of signals and choice of channels. Similarly, to create datacards for dielectron and combination of dimuon and dielectron channels, the choice of signals and other parameters can be made in `cfgs/scanConfiguration_elel_2LB.py` and `cfgs/scanConfiguration_elmu_2LB.py`.
 
 
