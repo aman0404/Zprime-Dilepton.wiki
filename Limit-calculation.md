@@ -6,7 +6,7 @@ To simplify the explanation, let's divide this task in three parts:
 2. Estimating the observed and expected limits
 3. Plotting the limits 
 
-The 
+Before running the framework, one needs to set up the recommended CMSSW release and combine framework. Please follow the instructions [here](https://github.com/aman0404/Zprime-Dilepton/tree/main/limit_calculation#readme) to set up the tool. 
 
 ### Creating datacards
 
