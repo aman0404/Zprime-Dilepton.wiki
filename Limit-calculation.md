@@ -40,6 +40,25 @@ Finally, all these functions are called in this main script `runInterpretation.p
 
 To create datacards for the dimuon channel,
 
-`python runInterpretation.py -c mumu_2LB -t dimuon_zeroB --BBLL -w`
+`python3 runInterpretation.py -c mumu_2LB -t dimuon_zeroB --BBLL -w`
 
-where -t adds a tag to datacard directory. 
+where `-t` adds a tag to datacard directory name, `-c` is to choose dimuon channel (mumu_2LB)  or dielectron channel (elel_2LB) or combination of both (elmu_2LB). `-w` label is used if one needs to create datacards but not submitting the jobs for limit calculations.
+
+
+In case of destructive interference and creating datacards to be used for physics model, `--is_int` label is used.
+
+`python3 runInterpretation.py -c mumu_2LB -t dimuon_zeroB --BBLL -w --is_int`
+
+
+To create datacards above a certain mass threshold, `--singlebin` label is added with `-m` label to define the mass cut.
+
+`python3 runInterpretation.py -c mumu_2LB -t dimuon_zeroB --BBLL -w -m 1900 --singlebin`
+
+
+The datacards will be written in `dataCards_mumu_2LB_dimuon_zeroB` directory for the selected channels.
+
+
+
+
+
+
