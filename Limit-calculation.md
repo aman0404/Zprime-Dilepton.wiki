@@ -89,4 +89,26 @@ For expected limits only:
 *** 
 ### Plotting the limits 
 
+Before plotting the limits, a txt file is generated from the output limit trees. To create the txt card file for the expected limits:
 
+
+`python3 createLimitCard.py -c mumu_2LB -t dimuon_zeroB_exp --BBLL --exp`
+
+To create the txt card file for the observed limit trees:
+
+`python3 createLimitCard.py -c mumu_2LB -t dimuon_zeroB_obs --BBLL`
+
+
+This will read results_mumu_2LB_dimuon_zeroB_exp and results_mumu_2LB_dimuon_zeroB_obs folders and will create txt files in the `cards` folders.
+
+To plot the limits as function of cross section times branching ratio vs Lambda (the energy scale), `makeLimitPlotCI.py` script is used. 
+
+`python3 makeLimitPlotCI.py -c mumu_2LB -t dimuon_zeroB_exp --BBLL --smooth --obs cards/BBLL_limitCard_mumu_2LB_Obs_m1000_m1900_negRL_3M_obs_singleBin_combB_negRL.txt --exp cards/BBLL_limitCard_mumu_2LB_Exp_m1000_m1900_negRL_3M_exp_singleBin_combB_negRL.txt`
+
+The same functionality is used for BSLL signal model.
+
+For the destructive interference, the limits are estimated above a certain mass threshold and are plotted as a function of signal strength using `makeRLimitPlotCI.py` script. The exclusion point or lower limit on Lambda is then estimated when signal strength is equal to 1.
+
+***
+
+Please note that the numInt parameter is optimized by scanning values from 500k to 5M, and the operating point is chosen where the limits saturate and no longer vary. Similarly, --rMax is chosen by taking the value three to five times the expected limit.   
