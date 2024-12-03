@@ -8,6 +8,7 @@ To simplify the explanation, let's divide this task in three parts:
 
 Before running the framework, one needs to set up the recommended CMSSW release and combine framework. Please follow the instructions [here](https://github.com/aman0404/Zprime-Dilepton/tree/main/limit_calculation#readme) to set up the tool. 
 
+***
 ### Creating datacards
 
 The datacards are created by just reading the signal region output histograms for different backgrounds, signals and data. The functionality to create datacards is pretty straightforward and is described below in detail. 
@@ -57,7 +58,8 @@ To create datacards above a certain mass threshold, `--singlebin` label is added
 
 The datacards will be written in `dataCards_mumu_2LB_dimuon_zeroB` directory for the selected channels.
 
-
+***
+###  Estimating the observed and expected limits
 
 
 
