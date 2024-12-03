@@ -6,6 +6,8 @@ To simplify the explanation, let's divide this task in three parts:
 2. Estimating the observed and expected limits
 3. Plotting the limits 
 
+The 
+
 ### Creating datacards
 
 The datacards are created by just reading the signal region output histograms for different backgrounds, signals and data. The functionality to create datacards is pretty straightforward and is described below in detail. 
@@ -40,4 +42,4 @@ To create datacards for the dimuon channel,
 
 `python runInterpretation.py -c mumu_2LB -t dimuon_zeroB --BBLL -w`
 
-where -t adds a tag to datacard directory.
+where -t adds a tag to datacard directory. 
