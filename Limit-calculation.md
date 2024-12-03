@@ -61,6 +61,32 @@ The datacards will be written in `dataCards_mumu_2LB_dimuon_zeroB` directory for
 ***
 ###  Estimating the observed and expected limits
 
+The limits for this iteration of the analysis are computed with `MarkovChainMC` method. The main parameters that go as an input in the Markov Chain integration are number of tries (`--tries`), number of iterations (`--i`) and number of burn-in steps (`--b`).  We set the burn-in steps to default. The other two parameters are defined in channel specific configuration files [here](https://github.com/aman0404/Zprime-Dilepton/blob/main/limit_calculation/cfgs/). For example, `numToys` actually sets the number of tries in the calculations and is optimized to the value 10. The limit calculation is extremely sensitive to number of iterations which is set using `numInt` variable and is optimized to the value 3M. This number increases as the number of channels increases. Therefore, while running a single channel for testing purposes, this value can be set to a lower value such as 500k or 1M.
 
+
+The expected limits are estimated running a set of toys (500). Therefore, the limits cannot be run locally. The framework has a functionality to submit `slurm` or `crab` jobs to estimate the limits. Below are some examples of such cases.
+
+To run expected limits for BBLL signal model,
+
+`python3 runInterpretation.py -c mumu_2LB -t dimuon_zeroB_exp --BBLL -e -r  -s --nToysExp 500 &> runInterpretation_mumu_bbll_ZeroB_exp.log`  
+
+where `-e` label defines the expected limits case and `-s` label submits the slurm jobs at Purdue nodes.  The log file will keep track of any errors for debugging purposes. One can drop this, if not needed.
+
+To submit these jobs at crab, replace `-s` label with `--crab` label. 
+
+Similarly, to run observed limits for BBLL signal model, 
+
+`python3 runInterpretation.py -c mumu_2LB -t dimuon_zeroB_obs --BBLL -r  -s &> runInterpretation_mumu_bbll_ZeroB_obs.log`
+
+In case of estimating limits above a certain mass threshold, `-m XXXX` and `--singlebin` is added to the above command lines.
+
+If the limit jobs are submitted through slurm, the output will be written in the same local folder. If the jobs are submitted through crab, the jobs will be written in Purdue EOS directory. Therefore, one needs to copy those files locally to plot the limits. To copy the files locally, one can use [these scripts](https://github.com/aman0404/Zprime-Dilepton/blob/main/limit_calculation/v2_copy_crab_files.sh). Once the files are copied locally, the outputs from different toy runs (in case of expected limits only) can be merged together in single output file using the following script.
+
+For expected limits only:
+
+`python3 createLimitCard.py -c mumu_2LB -t dimuon_zeroB_exp --BBLL --exp --merge`
+
+*** 
+### Plotting the limits 
 
 
