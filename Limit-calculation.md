@@ -33,6 +33,11 @@ Therefore, the datacards are produced with these input histograms for the destru
 
 The `createSingleBinCI` function is used to create datacard inputs above a certain mass threshold where the output mass histograms are above a certain mass threshold and are used to estimate limits as a function of mass threshold. 
 
-Finally, all these functions are called in this main script `runInterpretation.py`. To produce datacards for the dimuon channel, `cfgs/scanConfiguration_mumu_2LB.py` is used to define the choice of signals and choice of channels. Similarly, to create datacards for dielectron and combination of dimuon and dielectron channels, the choice of signals and other parameters can be made in `cfgs/scanConfiguration_elel_2LB.py` and `cfgs/scanConfiguration_elmu_2LB.py`.
+Finally, all these functions are called in this main script `runInterpretation.py`. To produce datacards for the dimuon channel, `cfgs/scanConfiguration_mumu_2LB.py` is used to define the choice of signals and choice of channels. Similarly, to create datacards for dielectron and combination of dimuon and dielectron channels, the choice of signals and other parameters can be made in `cfgs/scanConfiguration_elel_2LB.py` and `cfgs/scanConfiguration_elmu_2LB.py`. For example, to write datacards for 
 
 
+To create datacards for the dimuon channel,
+
+`python runInterpretation.py -c mumu_2LB -t dimuon_zeroB --BBLL -w`
+
+where -t adds a tag to datacard directory.
